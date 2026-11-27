@@ -1,0 +1,67 @@
+{
+  "expo": {
+    "name": "CampusNav",
+    "slug": "campusnav",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/CampusNav.png",
+    "scheme": "campusnav",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "CampusNav uses your location to show your position on the campus map and help you navigate to buildings.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "CampusNav uses your location to show your position on the campus map and help you navigate to buildings."
+      }
+    },
+    "android": {
+      "package": "com.kaethy04.campusnav",
+      "permissions": [
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/images/CampusNav.png"
+    },
+    "plugins": [
+      [
+         "expo-router"
+      
+      ],
+      "expo-font",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "enableMinifyInReleaseBuilds": false
+          }
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/CampusNav.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#03294e"
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "CampusNav uses your location to show your position on the campus map and help you navigate to buildings."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      
+    },
+    "extra": {
+      "eas": {
+        "projectId": "d5633396-0f59-4760-bf5f-03d73cccf211"
+      }
+    }
+  }
+}
